@@ -1,0 +1,1 @@
+https://discord.gg/EDUsw4BSBF vs foxa server is dead so heres the aumsum funkin server for now
